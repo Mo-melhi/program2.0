@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="FavIcon-edited-03.png" type="image/png"  sizes="16x16">
+    <title>كيك أوت | KickOut — تحدي عشاق WWE</title>
+    <meta name="description" content="كيك أوت: لعبة الأسئلة والتحديات التنافسية لعشاق WWE. واجه أصدقاءك، اختر الفئات، اجمع النقاط، واثبت أنك البطل الحقيقي.">
+
+    <!-- Fonts: Cairo (display) + Tajawal (body) with proper Arabic glyphs -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- ============================================================
+         AMBIENT ARENA BACKGROUND (spotlights, glow, particles)
+         ============================================================ -->
+    <div class="arena-bg" aria-hidden="true">
+        <div class="spotlight spotlight--left"></div>
+        <div class="spotlight spotlight--right"></div>
+        <div class="beam beam--1"></div>
+        <div class="beam beam--2"></div>
+        <div class="grid-floor"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- ============================================================
+         STICKY HEADER
+         ============================================================ -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header__inner">
+            <a href="#hero" class="brand" aria-label="كيك أوت — الرئيسية">
+                <img src="kickout-logo.png" alt="شعار كيك أوت" class="brand__logo">
+            </a>
+
+            <nav class="nav" id="primaryNav" aria-label="التنقل الرئيسي">
+                <a href="#hero" class="nav__link">الرئيسية</a>
+                <a href="#how" class="nav__link">كيف تلعب؟</a>
+                <a href="#categories" class="nav__link">الفئات</a>
+                <a href="#features" class="nav__link">المميزات</a>
+                <a href="#cta" class="nav__link nav__link--cta">ابدأ الآن</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============================================================
+             HERO — championship match card
+             ============================================================ -->
+        <section class="hero" id="hero">
+            <div class="container hero__inner">
+                <div class="hero__content" data-parallax="0.04">
+                    <h1 class="hero__title">
+                        <span class="reveal" style="--d:.05s">اختبر معرفتك</span>
+                        <span class="reveal hero__title--gold" style="--d:.15s">بعالم <span class="ltr">WWE</span></span>
+                    </h1>
+                    <p class="hero__subtitle reveal" style="--d:.28s">
+                        واجه أصدقاءك، اختر الفئات، اجمع النقاط، واثبت أنك البطل الحقيقي.
+                    </p>
+                    <div class="hero__actions reveal" style="--d:.4s">
+                        <a href="#cta" class="btn btn--primary">ابدأ لعبة جديدة</a>
+                        <a href="#how" class="btn btn--ghost">شاهد طريقة اللعب</a>
+                    </div>
+                </div>
+
+                <!-- VS competition centerpiece -->
+                <div class="matchcard reveal" style="--d:.3s" data-parallax="0.08">
+                    <div class="matchcard__frame">
+                        <span class="matchcard__tag">بطاقة التحدي</span>
+                        <div class="matchcard__teams">
+                            <div class="matchcard__side matchcard__side--a">
+                                <span class="matchcard__role">فريق</span>
+                                <span class="matchcard__word">المعرفة</span>
+                            </div>
+                            <div class="matchcard__vs">
+                                <span class="ltr">VS</span>
+                            </div>
+                            <div class="matchcard__side matchcard__side--b">
+                                <span class="matchcard__role">فريق</span>
+                                <span class="matchcard__word">التحدي</span>
+                            </div>
+                        </div>
+                        <div class="matchcard__bar"><span></span></div>
+                        <span class="matchcard__foot">الحلبة في انتظارك</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-angle section-angle--bottom"></div>
+        </section>
+
+        <!-- ============================================================
+             HOW TO PLAY — interactive timeline
+             ============================================================ -->
+        <section class="how" id="how">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="section-head__eyebrow">خطوة بخطوة</span>
+                    <h2 class="section-head__title">كيف تلعب؟</h2>
+                </header>
+
+                <ol class="timeline">
+                    <li class="timeline__step reveal" style="--d:.05s">
+                        <span class="timeline__num">1</span>
+                        <div class="timeline__body">
+                            <h3>أنشئ لعبة جديدة</h3>
+                            <p>ابدأ منافسة جديدة في ثوانٍ وادخل أجواء البطولة.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__step reveal" style="--d:.13s">
+                        <span class="timeline__num">2</span>
+                        <div class="timeline__body">
+                            <h3>أدخل اسم الفريق الأول والثاني</h3>
+                            <p>سمِّ فريقك وفريق منافسك واستعدوا للمواجهة.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__step reveal" style="--d:.21s">
+                        <span class="timeline__num">3</span>
+                        <div class="timeline__body">
+                            <h3>اختر أربع فئات مختلفة</h3>
+                            <p>فئتان لكل فريق من عالم <span class="ltr">WWE</span> المليء بالمفاجآت.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__step reveal" style="--d:.29s">
+                        <span class="timeline__num">4</span>
+                        <div class="timeline__body">
+                            <h3>ابدأ بفتح الأسئلة وجمع النقاط</h3>
+                            <p>افتح الأسئلة، أجِب بسرعة، وامنح النقاط للفريق الفائز.</p>
+                        </div>
+                    </li>
+                    <li class="timeline__step reveal" style="--d:.37s">
+                        <span class="timeline__num">5</span>
+                        <div class="timeline__body">
+                            <h3>الفريق صاحب أعلى مجموع نقاط يفوز</h3>
+                            <p>من يجمع أكبر عدد من النقاط يرفع لقب البطولة.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             FEATURES
+             ============================================================ -->
+        <section class="features" id="features">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="section-head__eyebrow">لماذا نحن</span>
+                    <h2 class="section-head__title">لماذا كيك أوت؟</h2>
+                </header>
+
+                <div class="feature-grid">
+                    <article class="feature-card reveal" style="--d:.04s">
+                        <div class="feature-card__number">01</div>
+                        <h3>فئات <span class="ltr">WWE</span> متنوعة</h3>
+                        <p>مجموعة واسعة من الفئات تغطي كل ما يخص عالم المصارعة.</p>
+                    </article>
+                    <article class="feature-card reveal" style="--d:.1s">
+                        <div class="feature-card__number">02</div>
+                        <h3>مئات الأسئلة</h3>
+                        <p>مخزون ضخم من الأسئلة يضمن تحدياً مختلفاً في كل لعبة.</p>
+                    </article>
+                    <article class="feature-card reveal" style="--d:.16s">
+                        <div class="feature-card__number">03</div>
+                        <h3>تحديات جماعية ممتعة</h3>
+                        <p>اجمع أصدقاءك وانقسموا إلى فريقين في أجواء حماسية.</p>
+                    </article>
+                    <article class="feature-card reveal" style="--d:.22s">
+                        <div class="feature-card__number">04</div>
+                        <h3>واجهة سهلة وسريعة</h3>
+                        <p>تصميم بسيط وسلس يجعلك تبدأ اللعب بلا تعقيد.</p>
+                    </article>
+                    <article class="feature-card reveal" style="--d:.28s">
+                        <div class="feature-card__number">05</div>
+                        <h3>نتائج فورية</h3>
+                        <p>لوحة نتائج حية تعرض تقدّم الفرق لحظة بلحظة.</p>
+                    </article>
+                    <article class="feature-card reveal" style="--d:.34s">
+                        <div class="feature-card__number">06</div>
+                        <h3>تجربة تنافسية حماسية</h3>
+                        <p>أجواء بطولة حقيقية تشعل روح المنافسة بينكم.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             CATEGORY SHOWCASE
+             ============================================================ -->
+        <section class="categories" id="categories">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="section-head__eyebrow">عالم لا ينتهي</span>
+                    <h2 class="section-head__title">استكشف الفئات</h2>
+                </header>
+
+                <div class="cat-grid" id="catGrid">
+                    <article class="cat-card reveal" style="--d:.04s" data-tilt>
+                        <span class="cat-card__index">01</span>
+                        <h3 class="cat-card__name">المصارعين</h3>
+                        <p class="cat-card__desc">أبرز نجوم الحلبة وأساطيرها.</p>
+                    </article>
+                    <article class="cat-card reveal" style="--d:.1s" data-tilt>
+                        <span class="cat-card__index">02</span>
+                        <h3 class="cat-card__name">الألقاب</h3>
+                        <p class="cat-card__desc">أحزمة البطولات وحاملوها عبر التاريخ.</p>
+                    </article>
+                    <article class="cat-card reveal" style="--d:.16s" data-tilt>
+                        <span class="cat-card__index">03</span>
+                        <h3 class="cat-card__name">ريسلمانيا</h3>
+                        <p class="cat-card__desc">أعظم حدث في عالم المصارعة.</p>
+                    </article>
+                    <article class="cat-card reveal" style="--d:.22s" data-tilt>
+                        <span class="cat-card__index">04</span>
+                        <h3 class="cat-card__name">الرويال رامبل</h3>
+                        <p class="cat-card__desc">المواجهة الكبرى التي لا تُنسى.</p>
+                    </article>
+                    <article class="cat-card reveal" style="--d:.28s" data-tilt>
+                        <span class="cat-card__index">05</span>
+                        <h3 class="cat-card__name">العروض الشهرية</h3>
+                        <p class="cat-card__desc">أحداث ولحظات صنعت التاريخ.</p>
+                    </article>
+                    <article class="cat-card reveal" style="--d:.34s" data-tilt>
+                        <span class="cat-card__index">06</span>
+                        <h3 class="cat-card__name">الفرق والأساطير</h3>
+                        <p class="cat-card__desc">شراكات وأبطال خلّدهم الجمهور.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             FINAL CTA
+             ============================================================ -->
+        <section class="cta" id="cta">
+            <div class="cta__spotlight" aria-hidden="true"></div>
+            <div class="container cta__inner reveal">
+                <h2 class="cta__title">هل أنت مستعد لدخول الحلبة؟</h2>
+                <p class="cta__subtitle">ابدأ التحدي الآن واكتشف من يملك أكبر معرفة بعالم <span class="ltr">WWE</span>.</p>
+                <a href="#hero" class="btn btn--primary btn--lg">ابدأ لعبة جديدة</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <img src="kickout-logo.png" alt="شعار كيك أوت" class="site-footer__logo">
+            <p class="site-footer__tagline">لعبة الأسئلة والتحديات لعشاق <span class="ltr">WWE</span>.</p>
+            <p class="site-footer__copy">حقوق النشر © 2026 — كيك أوت</p>
+        </div>
+    </footer>
+
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
